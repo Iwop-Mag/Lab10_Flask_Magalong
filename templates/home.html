@@ -1,0 +1,20 @@
+﻿{% extends 'base.html' %}
+
+{% block content %}
+<!-- Show Current User Email -->
+{% if current_user.is_authenticated %}
+<p>Welcome, {{ current_user.email }}</p>
+{% endif %}
+
+<h2>Welcome to the Home Page!</h2>
+<p>This is a simple Flask web application.</p>
+
+<h2>Hello, I am {{ name }}!</h2>
+<p>Welcome to my Flask Activity 10 web page.</p>
+<p>Section: {{ section }}</p>
+
+<!-- Add Welcome Message in Home Page -->
+<h2>Welcome, student!</h2>
+<p>This app was built using Flask and Jinja2 templates.</p>
+
+{% endblock %}
